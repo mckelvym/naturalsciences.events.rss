@@ -2,10 +2,46 @@
 <rss xmlns:ev="http://purl.org/rss/1.0/modules/event/" version="2.0">
   <channel>
     <title>Natural Sciences Museum Science Café Events</title>
-    <link>https://naturalsciences.org/calendar/events/</link>
+    <link>https://www.naturalsciences.org/events</link>
     <description>Science Café events from the North Carolina Museum of Natural Sciences</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 14:16:20 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:48:26 GMT</lastBuildDate>
+    <item>
+      <title>Science Cafe: NC 4-H Game of Drones (Feb 11, 2027)</title>
+      <link>https://www.naturalsciences.org/calendar/event/science-cafe-nc-4-h-game-drones</link>
+      <guid isPermaLink="true">https://www.naturalsciences.org/calendar/event/science-cafe-nc-4-h-game-drones</guid>
+      <ev:startdate>2027-02-11</ev:startdate>
+      <description><![CDATA[STEM Specialist Johnathan Blue delivers youth-centered programs that connect STEM exploration, positive youth development and future career pathways. For this Science Café, join Blue to learn how one of these programs, NC 4-H Game of Drones, uses hands-on learning, competition and youth development to open doors to STEM careers across the region for the next generation.]]></description>
+      <pubDate>Mon, 28 Dec 2026 15:48:26 +0000</pubDate>
+      <enclosure type="image/jpeg" url="https://www.naturalsciences.org/sites/default/files/2026-12/Drone-Whiteville.jpg"/>
+    </item>
+    <item>
+      <title>Whiteville Science Cafe: The Power of Community Observations (Jan 28, 2027)</title>
+      <link>https://www.naturalsciences.org/calendar/event/whiteville-science-cafe-power-community-observations</link>
+      <guid isPermaLink="true">https://www.naturalsciences.org/calendar/event/whiteville-science-cafe-power-community-observations</guid>
+      <ev:startdate>2027-01-28</ev:startdate>
+      <description><![CDATA[Explore how community science programs like CoCoRaHS help us understand changing weather patterns and their connections to climate change and biodiversity loss. Participants will examine how local environmental data can inform climate choices and support stewardship actions in their communities. Through real-world examples, we will discuss the role of citizen scientists in monitoring environmental change and protecting ecosystems for future generations. Together, we will consider how young peopl...]]></description>
+      <pubDate>Mon, 28 Dec 2026 15:48:26 +0000</pubDate>
+      <enclosure type="image/jpeg" url="https://www.naturalsciences.org/sites/default/files/2026-11/January-2027-TeenScienceCafe-Event-Pic.jpg"/>
+    </item>
+    <item>
+      <title>Science Café (Jan 21, 2027)</title>
+      <link>https://www.naturalsciences.org/calendar/event/science-cafe-1</link>
+      <guid isPermaLink="true">https://www.naturalsciences.org/calendar/event/science-cafe-1</guid>
+      <ev:startdate>2027-01-21</ev:startdate>
+      <description><![CDATA[Grab a bite from the Daily Planet Café and join us for our monthly Science Café. Gather with other curious minds at this after-hours event for an informal presentation and conversation about current science topics with guest experts. This month’s speaker will be announced soon!]]></description>
+      <pubDate>Mon, 28 Dec 2026 15:48:26 +0000</pubDate>
+      <enclosure type="image/jpeg" url="https://www.naturalsciences.org/sites/default/files/2026-11/science_cafe_placeholder.jpg"/>
+    </item>
+    <item>
+      <title>Teen Science Cafe: Making Radiation Treatments Safer (Jan 8, 2027)</title>
+      <link>https://www.naturalsciences.org/calendar/event/teen-science-cafe-making-radiation-treatments-safer</link>
+      <guid isPermaLink="true">https://www.naturalsciences.org/calendar/event/teen-science-cafe-making-radiation-treatments-safer</guid>
+      <ev:startdate>2027-01-08</ev:startdate>
+      <description><![CDATA[Want to learn what happens when physics, computer technology and healthcare come together? Join medical physicist Megan Bright as she explains how new camera technology, that accounts for a patient's breathing and movement, is producing clearer x-ray images that help doctors deliver safer and more accurate cancer treatments. Bright will also discuss the different career paths within the medical physics field. Can't make it to the museum? Join us online.]]></description>
+      <pubDate>Mon, 28 Dec 2026 15:48:26 +0000</pubDate>
+      <enclosure type="image/jpeg" url="https://www.naturalsciences.org/sites/default/files/2026-12/Image%20by%20Mitrey%20from%20Pixabay.jpg"/>
+    </item>
     <item>
       <title>Science Café (Jan 21, 2027)</title>
       <link>https://www.naturalsciences.org/calendar/event/science-cafe-2026-12-17/2027-01-21/</link>
